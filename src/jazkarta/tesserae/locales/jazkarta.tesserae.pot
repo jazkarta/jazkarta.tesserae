@@ -1,0 +1,303 @@
+#--- PLEASE EDIT THE LINES BELOW CORRECTLY ---
+#SOME DESCRIPTIVE TITLE.
+#FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-07-23 05:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"Language-Code: en\n"
+"Language-Name: English\n"
+"Preferred-Encodings: utf-8 latin1\n"
+"Domain: jazkarta.tesserae\n"
+
+#: ../configure.zcml:186
+msgid "A tile which displays an image that is swapped for another on mobile"
+msgstr ""
+
+#: ../configure.zcml:162
+msgid "A tile which displays collection content with images"
+msgstr ""
+
+#: ../configure.zcml:150
+msgid "A tile which displays content with an image"
+msgstr ""
+
+#: ../configure.zcml:174
+msgid "A tile which displays html on top of a background image"
+msgstr ""
+
+#: ../configure.zcml:174
+msgid "Background Image"
+msgstr ""
+
+#: ../slider.py:41
+msgid "Begin typing a title"
+msgstr ""
+
+#: ../image_focus.py:29
+msgid "Bottom"
+msgstr ""
+
+#: ../image_focus.py:34
+msgid "Bottom left"
+msgstr ""
+
+#: ../image_focus.py:35
+msgid "Bottom right"
+msgstr ""
+
+#: ../slider.py:72
+msgid "Carousel interval"
+msgstr ""
+
+#: ../image_focus.py:27
+msgid "Center"
+msgstr ""
+
+#: ../configure.zcml:162
+msgid "Collection Summary"
+msgstr ""
+
+#: ../slider.py:73
+msgid "Delay in ms between changing slides. Leave blank to never auto-cycle."
+msgstr ""
+
+#: ../browser/slider.py:59
+msgid "Edit Slider Configuration"
+msgstr ""
+
+#: ../background.py:37
+msgid "Enable parallax scroll effect on background image"
+msgstr ""
+
+#: ../background.py:23
+msgid "Enter a CSS color value to use as a background"
+msgstr ""
+
+#: ../responsive_image.py:29
+msgid "Enter a description of the image for screen readers, etc."
+msgstr ""
+
+#: ../collection.py:50
+msgid "Events will always include start date"
+msgstr ""
+
+#: ../slider.py:46
+msgid "External Link"
+msgstr ""
+
+#: ../background.py:44
+msgid "HTML"
+msgstr ""
+
+#: ../slider.py:26
+msgid "Image"
+msgstr ""
+
+#: ../responsive_image.py:28
+msgid "Image Alt Text"
+msgstr ""
+
+#: ../slider.py:94
+msgid "Image Scale"
+msgstr ""
+
+#: ../image_focus.py:63
+msgid "Image focus"
+msgstr ""
+
+#: ../summary.py:38
+msgid "Include the publication date in the summary (events will always include the start date)"
+msgstr ""
+
+#: ../configure.zcml:42
+msgid "Installs common jazkarta.tesserae mosaic tiles and styles."
+msgstr ""
+
+#: ../configure.zcml:23
+msgid "Installs jazkarta.tesserae mosaic tiles and styles for Plone 4.3."
+msgstr ""
+
+#: ../configure.zcml:33
+msgid "Installs jazkarta.tesserae mosaic tiles and styles for Plone 5.x."
+msgstr ""
+
+#: ../configure.zcml:51
+msgid "Installs jazkarta.tesserae mosaic tiles and styles."
+msgstr ""
+
+#: ../slider.py:32
+msgid "Internal Content Link"
+msgstr ""
+
+#: ../responsive_image.py:36
+msgid "Leave unset for original image size"
+msgstr ""
+
+#: ../image_focus.py:30
+msgid "Left"
+msgstr ""
+
+#: ../collection.py:38
+msgid "Number of items to display"
+msgstr ""
+
+#: ../slider.py:65
+msgid "Optionally constrain slider height with center crop, leave blank to use image height (all slides must have the same aspect ratio if no height is set)."
+msgstr ""
+
+#: ../slider.py:80
+msgid "Pause on hover?"
+msgstr ""
+
+#: ../configure.zcml:186
+msgid "Responsive Image"
+msgstr ""
+
+#: ../image_focus.py:31
+msgid "Right"
+msgstr ""
+
+#: ../collection.py:19
+msgid "Select an existing collection"
+msgstr ""
+
+#: ../summary.py:24
+msgid "Select an existing content item"
+msgstr ""
+
+#: ../slider.py:33
+msgid "Select content for this slide to link to or enter an external link below."
+msgstr ""
+
+#: ../background.py:31
+#: ../responsive_image.py:35
+msgid "Select maximum display size"
+msgstr ""
+
+#: ../summary.py:44
+msgid "Select the display orientation"
+msgstr ""
+
+#: ../slider.py:81
+msgid "Should the slider auto-cycle pause when the mouse is hovering over it?"
+msgstr ""
+
+#: ../slider.py:88
+msgid "Should the slider wrap from from the last side to the first?"
+msgstr ""
+
+#: ../collection.py:33
+msgid "Show collection title"
+msgstr ""
+
+#: ../summary.py:32
+msgid "Show content description"
+msgstr ""
+
+#: ../collection.py:44
+msgid "Show description of result items"
+msgstr ""
+
+#: ../image_focus.py:36
+msgid "Show entire image (no crop)"
+msgstr ""
+
+#: ../summary.py:37
+msgid "Show publication date"
+msgstr ""
+
+#: ../collection.py:49
+msgid "Show publication date of result items"
+msgstr ""
+
+#: ../profiles/common/types/sliderimage.xml
+msgid "Slider Image"
+msgstr ""
+
+#: ../browser/configure.zcml:49
+msgid "Slider View"
+msgstr ""
+
+#: ../slider.py:64
+msgid "Slider height (in px)"
+msgstr ""
+
+#: ../configure.zcml:150
+msgid "Summary Card"
+msgstr ""
+
+#: ../browser/configure.zcml:49
+msgid "Tesserae slider listing view."
+msgstr ""
+
+#: ../background.py:24
+msgid "This will be overlayed on top of the background image"
+msgstr ""
+
+#: ../image_focus.py:28
+msgid "Top"
+msgstr ""
+
+#: ../image_focus.py:32
+msgid "Top left"
+msgstr ""
+
+#: ../image_focus.py:33
+msgid "Top right"
+msgstr ""
+
+#: ../responsive_image.py:23
+msgid "URL link (optional)"
+msgstr ""
+
+#: ../background.py:18
+msgid "Upload an image to use as background"
+msgstr ""
+
+#: ../responsive_image.py:13
+msgid "Upload an image to use for desktop and tablet widths"
+msgstr ""
+
+#: ../responsive_image.py:18
+msgid "Upload an image to use for mobile widths"
+msgstr ""
+
+#: ../image_focus.py:64
+msgid "When this tile crops the image to fit, which part of the image should be kept in view. Choose \"Show entire image\" to fit the whole image without cropping."
+msgstr ""
+
+#: ../slider.py:95
+msgid "Which image scale should this slider use?"
+msgstr ""
+
+#: ../slider.py:87
+msgid "Wrap?"
+msgstr ""
+
+#: ../slider.py:53
+msgid "You must enter either a content item or an external link"
+msgstr ""
+
+#: ../configure.zcml:42
+msgid "jazkarta.tesserae (Common)"
+msgstr ""
+
+#: ../configure.zcml:23
+msgid "jazkarta.tesserae (Plone 4.3)"
+msgstr ""
+
+#: ../configure.zcml:33
+msgid "jazkarta.tesserae (Plone 5)"
+msgstr ""
+
+#: ../configure.zcml:51
+msgid "jazkarta.tesserae (uninstall)"
+msgstr ""

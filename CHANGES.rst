@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-1.1.1 (unreleased)
+1.2.0 (unreleased)
 ------------------
 
 - Add an "Image focus" (crop origin) field to the content summary, collection
