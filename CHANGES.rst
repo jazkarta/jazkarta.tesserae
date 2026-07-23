@@ -1,6 +1,19 @@
 CHANGELOG
 =========
 
+1.1.1 (unreleased)
+------------------
+
+- Add an "Image focus" (crop origin) field to the content summary, collection
+  summary and background image tiles. Editors can pick which part of the image
+  stays in view when it is cropped to fit, or choose "Show entire image" to fit
+  the whole image without cropping.
+  [alecm]
+
+- Update the standalone development buildout to Plone 5.2.14 so it builds under
+  Python 3.
+  [alecm]
+
 1.1.0 (2020-07-16)
 ------------------
 

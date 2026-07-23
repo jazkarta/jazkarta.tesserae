@@ -274,3 +274,34 @@ body#visual-portal-wrapper.pat-plone #edit-zone .contenttype-sliderimage:after {
     }
   }
 }
+
+/* Image focus / crop origin hints.
+   object-position only takes effect once a theme constrains the image box
+   (see the summary card variants in the theme), so on its own these rules do
+   not change how a standalone summary card renders. imageFocus-none opts out
+   of cropping via object-fit: contain. */
+.imageFocus-center img { object-position: center; }
+.imageFocus-top img { object-position: top; }
+.imageFocus-bottom img { object-position: bottom; }
+.imageFocus-left img { object-position: left; }
+.imageFocus-right img { object-position: right; }
+.imageFocus-top-left img { object-position: top left; }
+.imageFocus-top-right img { object-position: top right; }
+.imageFocus-bottom-left img { object-position: bottom left; }
+.imageFocus-bottom-right img { object-position: bottom right; }
+.imageFocus-none img { object-fit: contain; }
+
+/* The background image tile paints a background-image instead of an <img>,
+   and is always in a cover context, so focus applies here directly. */
+.background-image-tile {
+  &.imageFocus-center { background-position: center; }
+  &.imageFocus-top { background-position: top; }
+  &.imageFocus-bottom { background-position: bottom; }
+  &.imageFocus-left { background-position: left; }
+  &.imageFocus-right { background-position: right; }
+  &.imageFocus-top-left { background-position: top left; }
+  &.imageFocus-top-right { background-position: top right; }
+  &.imageFocus-bottom-left { background-position: bottom left; }
+  &.imageFocus-bottom-right { background-position: bottom right; }
+  &.imageFocus-none { background-size: contain; }
+}

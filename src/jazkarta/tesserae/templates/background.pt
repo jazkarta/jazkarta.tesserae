@@ -11,7 +11,7 @@
                     parallax view/parallax">
     <div class="background-image-tile"
          tal:attributes="style python:image_url and 'background-image: url(\'%s\');;'%image_url;
-                         class python:'background-image-tile' + (parallax and ' parallax' or '');">
+                         class python:'background-image-tile' + (parallax and ' parallax' or '') + ' ' + view.image_focus_class;">
         <div class="colored-background"
              tal:attributes="style python:background_color and 'background-color: %s;;'%background_color;">
             <div class="content-container" tal:content="structure view/html/output|nothing"></div>

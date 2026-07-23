@@ -7,6 +7,7 @@ except ImportError:
     RelatedItemsWidget = None
 from zExceptions import Unauthorized
 from zope import schema
+from .image_focus import image_focus_field
 from .summary import ContentSummaryTile
 from .summary import IContentSummaryTile
 from . import _
@@ -49,6 +50,10 @@ class ICollectionSummaryTile(IContentSummaryTile):
         description=_(u'Events will always include start date'),
         default=True,
     )
+
+    # Redeclared so it sorts to the end of the collection tile's form rather
+    # than inheriting the parent field's (earlier) form position.
+    image_focus = image_focus_field()
 
 
 class CollectionSummaryTile(ContentSummaryTile):

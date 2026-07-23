@@ -14,7 +14,7 @@
                              toLocalizedTime nocall:context/@@plone/toLocalizedTime;">
     <div class="card" tal:condition="nocall:content">
         <div tal:condition="image_url"
-             tal:attributes="class python:view.orientation == 'portrait' and 'cardLeft' or 'cardTop'">
+             tal:attributes="class python:(view.orientation == 'portrait' and 'cardLeft' or 'cardTop') + ' ' + view.image_focus_class">
             <a href="${url}" title="${title}">
                 <img alt="${title}" src="${image_url}" />
             </a>

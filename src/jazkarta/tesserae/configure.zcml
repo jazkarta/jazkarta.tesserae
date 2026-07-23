@@ -131,6 +131,12 @@
 
   <adapter factory=".slider.SliderConfigAdapter" />
 
+  <utility
+      component=".image_focus.ImageFocusVocabularyFactory"
+      provides="zope.schema.interfaces.IVocabularyFactory"
+      name="jazkarta.tesserae.ImageFocus"
+      />
+
   <plone:tile
       name="jazkarta.tesserae.content_summary"
       title="Summary Card"

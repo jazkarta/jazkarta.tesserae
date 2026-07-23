@@ -7,6 +7,8 @@ from Products.Five.browser.pagetemplatefile import ViewPageTemplateFile
 from z3c.form.browser.radio import RadioFieldWidget
 from zope import schema
 from zope.component import queryMultiAdapter
+from .image_focus import image_focus_field
+from .image_focus import ImageFocusMixin
 from . import _
 
 
@@ -36,6 +38,8 @@ class IBackgroundImageTile(model.Schema):
         default=False,
     )
 
+    image_focus = image_focus_field()
+
     content = RichText(
         title=_(u'HTML'),
         required=True,
@@ -46,7 +50,7 @@ class IBackgroundImageTile(model.Schema):
     )
 
 
-class BackgroundImageTile(PersistentTile):
+class BackgroundImageTile(ImageFocusMixin, PersistentTile):
 
     template = ViewPageTemplateFile('templates/background.pt')
     html = u''

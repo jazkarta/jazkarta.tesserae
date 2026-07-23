@@ -12,6 +12,8 @@ from Products.Five.browser.pagetemplatefile import ViewPageTemplateFile
 from zExceptions import Unauthorized
 from zope import schema
 from .config import IMAGE_NAMES
+from .image_focus import image_focus_field
+from .image_focus import ImageFocusMixin
 from .utils import uuidToObject
 from . import _
 
@@ -44,8 +46,10 @@ class IContentSummaryTile(model.Schema):
         values=(u'landscape', u'portrait'),
     )
 
+    image_focus = image_focus_field()
 
-class ContentSummaryTile(Tile):
+
+class ContentSummaryTile(ImageFocusMixin, Tile):
     """Existing content tile
     """
 
