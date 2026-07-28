@@ -68,7 +68,7 @@ def image_focus_field():
         ),
         vocabulary=u'jazkarta.tesserae.ImageFocus',
         default=DEFAULT_IMAGE_FOCUS,
-        required=False,
+        required=True,
     )
 
 
