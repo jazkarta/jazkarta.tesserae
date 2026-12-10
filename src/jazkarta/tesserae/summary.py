@@ -14,6 +14,7 @@ from zope import schema
 from .config import IMAGE_NAMES
 from .image_focus import image_focus_field
 from .image_focus import ImageFocusMixin
+from .utils import upcoming_event_dates
 from .utils import uuidToObject
 from . import _
 
@@ -98,3 +99,6 @@ class ContentSummaryTile(ImageFocusMixin, Tile):
     @property
     def orientation(self):
         return self.data.get('style', 'landscape')
+
+    def event_dates(self, obj):
+        return upcoming_event_dates(obj)

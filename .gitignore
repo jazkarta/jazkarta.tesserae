@@ -25,6 +25,11 @@ log.html
 output.xml
 pip-selfcheck.json
 report.html
+# written by bin/plone-compile-resources
+/Gruntfile.js
+/node_modules/
+/package-lock.json
+/package.json
 # excludes
 !.coveragerc
 !.editorconfig

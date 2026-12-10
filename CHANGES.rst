@@ -14,6 +14,11 @@ CHANGELOG
   Python 3.
   [alecm]
 
+- Show the next upcoming occurrence of a recurring event in the content
+  summary and collection summary tiles, and show an end date only when it
+  differs from the start date.
+  [alecm]
+
 1.1.0 (2020-07-16)
 ------------------
 
